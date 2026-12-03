@@ -649,19 +649,201 @@
    "title": "Gray swim @VMAC",
    "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
    "raw": "8:45am-10:45am @VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-04",
+   "allday": false,
+   "start": "18:00",
+   "end": "20:00",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:00-8:00pm@VMAC(N)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-05",
+   "allday": false,
+   "start": "18:30",
+   "end": "19:00",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-7:00pm@VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-05",
+   "allday": false,
+   "start": "18:30",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-06",
+   "allday": false,
+   "start": "17:45",
+   "end": "19:45",
+   "title": "Gray swim @VMAC(S)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:45-7:45pm@VMAC(S)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-07",
+   "allday": false,
+   "start": "17:00",
+   "end": "17:30",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-5:30pm @VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-07",
+   "allday": false,
+   "start": "17:00",
+   "end": "19:00",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-7:00pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-08",
+   "allday": false,
+   "start": "17:30",
+   "end": "19:30",
+   "title": "Gray swim @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:30-7:30pm@VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-09",
+   "allday": false,
+   "start": "09:00",
+   "end": "11:00",
+   "title": "Gray swim @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "9:00-11:00am @BCC"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-09",
+   "allday": false,
+   "start": "10:30",
+   "end": "11:00",
+   "title": "Gray strength @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "10:30-11:00am @BCC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-11",
+   "allday": false,
+   "start": "17:45",
+   "end": "19:45",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:45-7:45pm@VMAC(N)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-12",
+   "allday": false,
+   "start": "18:30",
+   "end": "19:00",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-7:00pm@VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-12",
+   "allday": false,
+   "start": "18:30",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-13",
+   "allday": false,
+   "start": "17:45",
+   "end": "19:45",
+   "title": "Gray swim @VMAC(S)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:45-7:45pm@VMAC(S)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-14",
+   "allday": false,
+   "start": "17:00",
+   "end": "17:30",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-5:30pm @VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-14",
+   "allday": false,
+   "start": "18:45",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:45-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "note",
+   "date": "2027-01-15",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: CUDA CLASSIC",
+   "location": "",
+   "raw": "CUDA CLASSIC"
+  },
+  {
+   "kind": "note",
+   "date": "2027-01-16",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: CUDA CLASSIC",
+   "location": "",
+   "raw": "CUDA CLASSIC"
+  },
+  {
+   "kind": "note",
+   "date": "2027-01-17",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: CUDA CLASSIC",
+   "location": "",
+   "raw": "CUDA CLASSIC"
   }
  ],
  "sequence": {
   "2026-12-15|strength": 1,
   "2026-12-17|strength": 1
  },
- "last_check": "2026-12-02T03:47:58-07:00",
+ "last_check": "2026-12-03T08:02:48-07:00",
  "tabs": [
   "2026-Nov 30-Dec 6",
   "2026-Dec 7-13",
   "2026-Dec 14-20",
   "2026-Dec 21-27",
-  "2026-Dec 28-Jan 3"
+  "2026-Dec 28-Jan 3",
+  "2027-Jan 4-10",
+  "2027-Jan 11-17"
  ],
  "warnings": []
 }
