@@ -594,11 +594,11 @@
    "kind": "swim",
    "date": "2026-12-29",
    "allday": false,
-   "start": "08:45",
-   "end": "10:45",
-   "title": "Gray swim @VMAC",
-   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
-   "raw": "8:45am-10:45am @VMAC"
+   "start": "13:00",
+   "end": "15:00",
+   "title": "Gray swim @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "1:00pm-3:00pm @BCC"
   },
   {
    "kind": "strength",
@@ -829,21 +829,413 @@
    "title": "Gray: CUDA CLASSIC",
    "location": "",
    "raw": "CUDA CLASSIC"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-19",
+   "allday": false,
+   "start": "18:30",
+   "end": "19:00",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-7:00pm@VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-19",
+   "allday": false,
+   "start": "18:30",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-20",
+   "allday": false,
+   "start": "05:30",
+   "end": "06:45",
+   "title": "Gray strength @MOB",
+   "location": "CrossFit Mob, 12351 Grant St Unit 300, Thornton, CO 80241",
+   "raw": "5:30-6:45am @MOB"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-20",
+   "allday": false,
+   "start": "17:45",
+   "end": "19:45",
+   "title": "Gray swim @VMAC(S)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:45-7:45pm@VMAC(S)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-21",
+   "allday": false,
+   "start": "17:00",
+   "end": "17:30",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-5:30pm @VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-21",
+   "allday": false,
+   "start": "18:45",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:45-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-22",
+   "allday": false,
+   "start": "16:45",
+   "end": "18:45",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "4:45-6:45pm @VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-23",
+   "allday": false,
+   "start": "16:00",
+   "end": "17:30",
+   "title": "Gray swim @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "4:00-5:30pm @BCC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-25",
+   "allday": false,
+   "start": "17:45",
+   "end": "19:45",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:45-7:45pm@VMAC(N)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-26",
+   "allday": false,
+   "start": "18:30",
+   "end": "19:00",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-7:00pm@VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-26",
+   "allday": false,
+   "start": "18:30",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:30-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-27",
+   "allday": false,
+   "start": "17:30",
+   "end": "19:30",
+   "title": "Gray swim @VMAC(S)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:30-7:30pm@VMAC(S)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-01-28",
+   "allday": false,
+   "start": "17:00",
+   "end": "17:30",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-5:30pm @VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-28",
+   "allday": false,
+   "start": "18:45",
+   "end": "20:30",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "6:45-8:30pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-29",
+   "allday": false,
+   "start": "18:15",
+   "end": "19:30",
+   "title": "Gray swim @NGLEN",
+   "location": "NGLEN",
+   "raw": "6:15-7:30pm@NGLEN"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-01-30",
+   "allday": false,
+   "start": "14:30",
+   "end": "16:00",
+   "title": "Gray swim @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "2:30-4:00pm@BCC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-01",
+   "allday": false,
+   "start": "17:15",
+   "end": "19:15",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:15-7:15pm@VMAC(N)"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-02-02",
+   "allday": false,
+   "start": "17:00",
+   "end": "17:30",
+   "title": "Gray strength @VMAC",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-5:30pm@VMAC"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-02",
+   "allday": false,
+   "start": "17:00",
+   "end": "19:00",
+   "title": "Gray swim @VMAC(N)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:00-7:00pm@VMAC(N)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-03",
+   "allday": false,
+   "start": "17:30",
+   "end": "19:30",
+   "title": "Gray swim @VMAC(S)",
+   "location": "Veterans Memorial Aquatic Center, 5310 E 136th Ave, Thornton, CO 80241",
+   "raw": "5:30-7:30pm@VMAC(S)"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-04",
+   "allday": false,
+   "start": "18:15",
+   "end": "19:30",
+   "title": "Gray swim @NGLEN",
+   "location": "NGLEN",
+   "raw": "6:15-7:30pm@NGLEN"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-05",
+   "allday": false,
+   "start": "18:15",
+   "end": "19:30",
+   "title": "Gray swim @NGLEN",
+   "location": "NGLEN",
+   "raw": "6:15-7:30pm@NGLEN"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-06",
+   "allday": false,
+   "start": "09:00",
+   "end": "11:00",
+   "title": "Gray swim @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "9:00-11:00am @BCC"
+  },
+  {
+   "kind": "strength",
+   "date": "2027-02-06",
+   "allday": false,
+   "start": "10:30",
+   "end": "11:00",
+   "title": "Gray strength @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "10:30-11:00am @BCC"
+  },
+  {
+   "kind": "note",
+   "date": "2027-02-12",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: GOUNDHOG INVITE",
+   "location": "",
+   "raw": "GOUNDHOG INVITE"
+  },
+  {
+   "kind": "note",
+   "date": "2027-02-13",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: GOUNDHOG INVITE",
+   "location": "",
+   "raw": "GOUNDHOG INVITE"
+  },
+  {
+   "kind": "note",
+   "date": "2027-02-14",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: GOUNDHOG INVITE",
+   "location": "",
+   "raw": "GOUNDHOG INVITE"
+  },
+  {
+   "kind": "swim",
+   "date": "2027-02-20",
+   "allday": false,
+   "start": "09:00",
+   "end": "11:00",
+   "title": "Gray swim @BCC",
+   "location": "Broomfield Community Center, 280 Spader Way, Broomfield, CO 80020",
+   "raw": "9:00-11:00am @BCC"
+  },
+  {
+   "kind": "note",
+   "date": "2027-02-26",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: AG STATE",
+   "location": "",
+   "raw": "AG STATE"
+  },
+  {
+   "kind": "note",
+   "date": "2027-02-27",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: AG STATE",
+   "location": "",
+   "raw": "AG STATE"
+  },
+  {
+   "kind": "note",
+   "date": "2027-02-28",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: AG STATE",
+   "location": "",
+   "raw": "AG STATE"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-05",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: DISTRICTS",
+   "location": "",
+   "raw": "DISTRICTS"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-06",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: DISTRICTS",
+   "location": "",
+   "raw": "DISTRICTS"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-07",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: DISTRICTS",
+   "location": "",
+   "raw": "DISTRICTS"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-11",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: PREMIER MEET",
+   "location": "",
+   "raw": "PREMIER MEET"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-12",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: PREMIER MEET",
+   "location": "",
+   "raw": "PREMIER MEET"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-13",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: PREMIER MEET",
+   "location": "",
+   "raw": "PREMIER MEET"
+  },
+  {
+   "kind": "note",
+   "date": "2027-03-14",
+   "allday": true,
+   "start": "",
+   "end": "",
+   "title": "Gray: PREMIER MEET",
+   "location": "",
+   "raw": "PREMIER MEET"
   }
  ],
  "sequence": {
   "2026-12-15|strength": 1,
   "2026-12-17|strength": 1,
   "2026-12-28|strength": 1,
-  "2026-12-28|swim": 1
+  "2026-12-28|swim": 1,
+  "2026-12-29|swim": 1
  },
- "last_check": "2026-12-28T15:24:28-07:00",
+ "last_check": "2026-12-29T12:55:22-07:00",
  "tabs": [
-  "2026-Dec 14-20",
-  "2026-Dec 21-27",
   "2026-Dec 28-Jan 3",
   "2027-Jan 4-10",
-  "2027-Jan 11-17"
+  "2027-Jan 11-17",
+  "2027-Jan 18-24",
+  "2027-Jan 25-31",
+  "2027-Feb 1-7",
+  "2027-Feb 8-14",
+  "2027-Feb 15-21",
+  "2027-Feb 22-28",
+  "2027-March-1-7",
+  "2027-March-8-14",
+  " 2027-March-15-21"
  ],
- "warnings": []
+ "warnings": [
+  "2027-March-8-14 2027-03-08: couldn't read Gray strength cell 'BCC?'",
+  "2027-March-8-14 2027-03-09: couldn't read Gray strength cell 'BCC?'",
+  "2027-March-8-14 2027-03-10: couldn't read Gray strength cell 'BCC?'"
+ ]
 }
